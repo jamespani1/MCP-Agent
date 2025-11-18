@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-groq
+langchain-community
+langchain-core
+langchain-mcp-adapters
+fastmcp
+tavily-python
+python-dotenv
+pydantic
